@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 7 418 418">
+  <!-- Иконка Artemis для сайта. Перерисована с ic_launcher_foreground.png:
+       у PNG углы непрозрачные белые, и на странице они торчали из-под
+       скругления, а во вкладке браузера — на тёмном фоне. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a7244"/>
+      <stop offset="1" stop-color="#1b553c"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="7" width="418" height="418" rx="68" fill="url(#bg)"/>
+  <g fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round">
+    <path d="M189.5 127 Q216 194 281 221 Q216 248 189.5 315 Q163 248 98 221 Q163 194 189.5 127 Z"/>
+    <path d="M298 97 Q309 121 333 132 Q309 143 298 167 Q287 143 263 132 Q287 121 298 97 Z"/>
+    <path d="M293.5 272 Q302.5 290.5 321 299.5 Q302.5 308.5 293.5 327 Q284.5 308.5 266 299.5 Q284.5 290.5 293.5 272 Z"/>
+  </g>
+</svg>
